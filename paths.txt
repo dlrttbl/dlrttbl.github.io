@@ -2,7 +2,7 @@ Name: Weekdays
 Applies: 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'
 URL: https://raw.githubusercontent.com/dlrttbl/dlrttbl.github.io/refs/heads/main/active%20timetables/260323mf-public.csv
 Name: Saturdays
-Applies: 'Saturday'
+Applies: 'Saturday', '2025-12-24'
 URL: https://raw.githubusercontent.com/dlrttbl/dlrttbl.github.io/refs/heads/main/active%20timetables/260606sa-public.csv
 Name: Sundays
 Applies: 'Sunday'
