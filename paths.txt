@@ -7,3 +7,6 @@ URL: https://raw.githubusercontent.com/dlrttbl/dlrttbl.github.io/refs/heads/main
 Name: Sundays
 Applies: 'Sunday'
 URL: https://raw.githubusercontent.com/dlrttbl/dlrttbl.github.io/refs/heads/main/active%20timetables/260607su-public.csv
+Name: Xmas Day
+Applies: '2026-12-25'
+URL: https://raw.githubusercontent.com/dlrttbl/dlrttbl.github.io/refs/heads/main/active%20timetables/260607notrains.csv
