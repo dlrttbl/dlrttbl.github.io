@@ -136,12 +136,12 @@ Applies: '2026-01-02'
 
 Text1: 'Infomation'
 Text2: 'DLR services finish at 23:30 tonight for rail milling works.'
-Text3: 'The standard timetable has been loaded, but this will become inaccurate as the evening progresses and services wind down early. Exercise caution.' 
+Text3: 'The standard timetable has been loaded, but this will become inaccurate as the evening progresses and services wind down early.' 
 Applies: '2026-05-07/2026-05-09'
 
-Text1: 'Infomation'
+Text1: 'Happy Christmas Eve 🎄'
 Text2: 'A modified service is in operation today.'
-Text3: 'The standard Saturday timetable has been loaded and should be broadly correct during the daytime, but will become inaccurate as services wind down early tonight. Exercise caution.' 
+Text3: 'The standard Saturday timetable has been loaded and should be broadly correct during the daytime, but will become inaccurate as services wind down early tonight.' 
 Applies: '2026-12-24'
 
 Text1: 'Infomation'
